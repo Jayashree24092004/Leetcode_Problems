@@ -46,6 +46,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0204-count-primes/) | Medium |
+| [0605-can-place-flowers](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0605-can-place-flowers/) | Easy |
 | [0835-image-overlap](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0835-image-overlap/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0605-can-place-flowers](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0605-can-place-flowers/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
