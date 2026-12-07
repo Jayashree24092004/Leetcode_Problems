@@ -20,6 +20,7 @@ int countPrimes(int n) {
             count++;
         }
     }
+    free(prime);
     return count;
     
 }
