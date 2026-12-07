@@ -1,8 +1,6 @@
 int countPrimes(int n) {
     int *prime=(int *)calloc(n,sizeof(int));
-    if (n <= 2) {
-        return 0;
-    }
+    
     for(int i=2;i<n;i++){
         prime[i]=1;
     }
