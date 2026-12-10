@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -75,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0013-roman-to-integer](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0013-roman-to-integer/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
+| [2295-replace-elements-in-an-array](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3483-unique-3-digit-even-numbers](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Recursion
@@ -140,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3498-reverse-degree-of-a-string](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
