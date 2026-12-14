@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1768-merge-strings-alternately](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1768-merge-strings-alternately/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 ## String
 | Problem Name | Difficulty |
@@ -35,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1071-greatest-common-divisor-of-strings](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/1621-number-of-sets-of-k-non-overlapping-line-segments/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2409-count-days-spent-together/) | Easy |
 | [3870-count-commas-in-range](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/3871-count-commas-in-range-ii/) | Medium |
@@ -171,4 +173,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/0204-count-primes/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2396-strictly-palindromic-number](https://github.com/Jayashree24092004/Leetcode_Problems/tree/main/2396-strictly-palindromic-number/) | Medium |
 <!---LeetCode Topics End-->
